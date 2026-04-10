@@ -1,0 +1,24 @@
+/* Scrollbar styling for outer div - webkit browsers */
+.custom-scroll-bar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scroll-bar::-webkit-scrollbar-track {
+  background: #374151;
+  border-radius: 10px;
+}
+
+.custom-scroll-bar::-webkit-scrollbar-thumb {
+  background: #6b7280;
+  border-radius: 10px;
+}
+
+.custom-scroll-bar::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+/* For Firefox */
+.custom-scroll-bar {
+  scrollbar-color: #6b7280 #374151;
+  scrollbar-width: thin;
+}
